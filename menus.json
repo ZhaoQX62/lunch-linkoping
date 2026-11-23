@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T07:33:14.856Z",
+  "updated": "2026-11-23T09:30:13.061Z",
   "menus": {
     "grand": {
       "ok": true,
@@ -15,18 +15,19 @@
       "year": 2026,
       "config": "https://restaurangyogi.com/lunch|Lunchmeny v.|Öppettider|"
     },
-    "melins": {
+    "cioccolata": {
       "ok": true,
-      "text": "LUNCH\nLunchen serveras på vardagar mellan kl: 11.15-13.30\nPå menyn hittar ni maträtter med inspiration från medelhavet.\nVi har alltid en fiskrätt och vegetariska alternativ. Utöver dagens rätter kan du välja goda pastarätter och fräscha sallader, poke bowls och matvåfflor.\nVeckans lunch\nsalladsbuffé ingår\nUngsbakad lax med paq choi, ris, salladslök och ponzusås 139 kr\nRaggmunksvåffla med bacon, rårörda lingon och grönkålschips 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa med ostsmörgås 109 kr\nZucchini och fetaostsallad 99 kr\nVeckans erbjudande 99 kr\nFajitakykling med ris, het mangosalsa, salladslök, nachos och jalapeños\nRaggmunksvåffla med bacon, grönkålschips och rårörda lingon 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa och ostsmörgås 109 kr\nVeckans erbjudande 99 kr\nSalladsbuffe samt egenrostad kaffe ingår\nVälkomna!",
-      "week": null,
-      "config": "https://www.melinscafe.se/lunch|LUNCH|bottom of page|"
-    },
-    "bon-bon": {
-      "ok": true,
-      "text": "Lunch v.47\nVardagar kl 11.30 - 14.00\nTill lunchen ingår bordsvatten, bröd, färskost och kaffe.\nDagens Rätt\n155\nMåndag\nKalvfärslimpa med champinjonsås, gelé, rostade morötter och kokt potatis\n155\nTisdag\nSkomakarlåda på svensk kyckling med potatispuré, bacon, purjolök och rödvinssky\n155\nOnsdag\nFriterad svensk fläskschnitzel Caesar style med romansallad, caesardressing, rödlök, bacon och krutonger\n155\nTorsdag\nKryddig lammgryta på svenskt lamm med pepperoni, tomat, linser, rostad potatis, citronkräm och persilja\n155\nFredag\nGrillad dubbelmarinerad fläskfilé med rostad potatis, bearnaisesås och chimichurri\n155\nVeckans Val\n199\nVeckans Special\nNattbakade, örtmarinerade fläskracks från svensk Durocgris med svamprisotto, gremolata, friterad kål och riven parmesan\n199\n169\nVeckans Fisk\nRegnbågslax med hummersås, broccoli, kokt potatis, citronkräm och örtsallad\n169\n149\nVeckans Vegetariska\nSvamprisotto med rostad pumpa, burrata, gremolata, friterad kål och riven parmesan\n149",
-      "week": 47,
+      "text": "DAGENS LUNCH\nMåndag:\nKycklingwallenbergare serveras med potatispuré och skirat smör. Toppas med pressgurka och gröna ärtor.\nHalstrad laxfilé serveras med kokt potatis och kall romsås. Toppas med räkor och citron.\nTisdag:\nKlassisk Wallenbergare serveras med potatismos och skirat smör. Toppas med lingon och ärtor.\nFisk och skaldjursgratäng i hummersås serveras med dillslungad potatis. Toppas med sparris och citron.\nOnsdag:\nFläskschnitzel serveras med örtrostad potatis samt rödvinsås och bearnaisesås. Toppas med ärtor.\nRäkfyllda spättarullader serveras med kokt potatis samt dill och hummersås. Toppas med sparris.\nTorsdag:\nSkomakarlåda serveras med potatispuré samt rödvinsås, oxfilé och bacon.\nPanerad och stekt kummelfilé serveras med dillslungad potatis och tatarsås. Toppas med citron.\nFredag:\nFläskfile black and white serveras med örtrostad potatis.\nCioccolatas fisk och skaldjursgryta. Toppas med aioli.\nVeckans husman\nKålpudding serveras med kokt potatis samt gräddsås och lingon.\nVeganska/ Vegetariska:\nFalafel 145kr\nServeras med rostad potatis, blandsallad och srirachadressing.\nVegetarisk pasta 145 kr\nKrämig pasta med portabellosvamp, vårlök, röd pesto och grädde.Toppas med buffelmozzarella.\nSallader:\nCeasarsallad med kyckling. 149kr\nRomansallad, kyckling, cocktailtomater, krutonger, bacon och parmesan.\nCeasarsallad med räkor. 159kr\nRomansallad, räkor, cocktailtomater, krutonger och parmesan.\nHalloumisallad. 149kr\nFriterad halloumi med blandsallad, cocktailtomater, krutonger, picklad rödlök och kalamataoliver.\nServeras med srirachamajonnäs.\nPasta:\nPasta Carbonara 155kr\nKycklingpasta 155kr\nKycklingfilé med portabellosvamp i en krämig sås med röd pesto och grädde.\nOxfilépasta 165kr\nTärnad oxfilé med portabellosvamp och vårlök i en krämig tryffelsås.\nToppas med riven parmesan.\nLaxpasta 159kr\nLaxfilé med räkor och sparris i en len skaldjursvelouté.\nToppas med riven parmesan.\n(Alla pastarätter serveras med pasta casarecce och parmesanost. Har man allergi så har vi även ägg och glutenfri pasta",
+      "week": 48,
       "year": 2026,
-      "config": "https://www.bonbonbrasserie.se/lunch-meny|Lunch v.|À La Carte|"
+      "config": "https://www.cioccolata.nu/lunch/|DAGENS LUNCH|Klicka här|"
+    },
+    "bouquet": {
+      "ok": true,
+      "text": "Veckans lunch\nServeras kl 11-15\nTill lunchen ingår bordsvatten, sallad och kaffe.\nPlat du jour v.48 149 kr\nÖrt- och Helstekt Kotlettrad\nStekt kotlettrad toppad med bacon, purjolök och äpple serveras med pressad potatis, svartvinbärsgelé samt gräddsås\nPanerad Flundrafilé\nPanerad och stekt flundrafilé serveras med dillkokt potatis, smörkokta ärtor och morötter samt remouladsås\nTomat- och Saffransrisotto\nRisotto smaksatt med tomat och saffran serveras med smulad fetaost, rostade kikärtor, friterad salvia samt green garlicdressing",
+      "week": 48,
+      "year": 2026,
+      "config": "https://brasseriebouquet.se/lunch|Veckans lunch|Tarte Flambée|"
     },
     "ok-smak-tak": {
       "ok": true,
@@ -37,17 +38,23 @@
     },
     "von-dufva": {
       "ok": true,
-      "text": "Dagens höjdpunkt 142:-\nVecka 47\nMÅNDAG\nGrillad kycklingfilé serveras med rostad potatis,\nugnsbakade chilirostade morötter och fetaostkräm. (L)\nTISDAG\nStekt fläskytterfilé och rostad potatis serveras med\nkrämig sweetchilisås och champinjoner.\nONSDAG\nBiffstroganoff med champinjoner, dijonsenap och crèmefraiche\nserveras med potatispuré och saltgurka. (L)\nTORSDAG\nKålpudding med kokt potatis, gräddsås,\nsmält smör och rårörda lingon.\nFREDAG\nFläskschnitzel med råriven stekt potatis,bearnaisesås, rödvinssky och citron. (G)\nVeckans vegetariska 135: -\nFylld tortelloni med ricotta och spenat serveras i krämig parmesansås och toppas med friterad grönkål och rostade frön. (G,L)\nVeckans fisk 159: -\nStekt lax med duschesspotatis, sandefjordsås med tångkaviar och gräslök, samt stekt sparris, citron och dill. (L)\nVeckans sallad 138: -\nGrekisk sallad med fetaost, romansallad, tomat, gurka, rödlök,\noliver, paprika serveras med tzatziki. (L)\nI lunchen ingår salladsbuffé, bröd, stilla vatten samt kaffe och kaka\nVarmt Välkomna!",
-      "week": 47,
+      "text": "Dagens höjdpunkt 142:-\nVecka 48\nMÅNDAG\nPannbiff serveras med stekt potatis, grönpepparsås, svartvinbärsgelé samt haricotsverts.\nTISDAG\nGräddstuvad potatis och lammkorv serveras med inlagda rödbetor & gurka samt senap.\nONSDAG\nKrämig kycklinggryta med pärllök och svamp serveras med ris och krispigt bacon.\nTORSDAG\nKlassiskt dillkött serveras med kokt potatis och morötter.\nFREDAG\nNattbakad karré serveras med gräddig äppelcidersås, kokt potatis och äpplemos.\nVeckans vegetariska 138: -\nHalloumigryta med paprika och svamp serveras med ris och bakade småtomater. (L)\nVeckans fisk 159: -\nUgnsbakad färsk kolja serveras med en smörig sparrissås och kokt potatis toppas med handskalade räkor, dill och citron. (L)\nVeckans soppa 138: -\nPotatis och purjolökssoppa serveras med krispigt bacon\nCrèmefraiche och krutonger. (L, G)\nI lunchen ingår salladsbuffé, bröd, stilla vatten samt kaffe och kaka\nVarmt Välkomna!",
+      "week": 48,
       "year": 2026,
       "config": "https://stadsmissionenost.se/restaurang-von-dufva/lunch|Dagens höjdpunkt|Kontakta oss|"
     },
-    "cioccolata": {
+    "melins": {
       "ok": true,
-      "text": "DAGENS LUNCH\nMåndag:\nKycklingwallenbergare serveras med potatispuré och skirat smör. Toppas med pressgurka och gröna ärtor.\nHalstrad laxfilé serveras med kokt potatis och kall romsås. Toppas med räkor och citron.\nTisdag:\nKlassisk Wallenbergare serveras med potatismos och skirat smör. Toppas med lingon och ärtor.\nFisk och skaldjursgratäng i hummersås serveras med dillslungad potatis. Toppas med sparris och citron.\nOnsdag:\nFläskschnitzel serveras med örtrostad potatis samt rödvinsås och bearnaisesås. Toppas med ärtor.\nRäkfyllda spättarullader serveras med kokt potatis samt dill och hummersås. Toppas med sparris.\nTorsdag:\nSkomakarlåda serveras med potatispuré samt rödvinsås, oxfilé och bacon.\nPanerad och stekt kummelfilé serveras med dillslungad potatis och tatarsås. Toppas med citron.\nFredag:\nFläskfile black and white serveras med örtrostad potatis.\nCioccolatas fisk och skaldjursgryta. Toppas med aioli.\nVeckans husman\nKålpudding serveras med kokt potatis samt gräddsås och lingon.\nVeganska/ Vegetariska:\nFalafel 145kr\nServeras med rostad potatis, blandsallad och srirachadressing.\nVegetarisk pasta 145 kr\nKrämig pasta med portabellosvamp, vårlök, röd pesto och grädde.Toppas med buffelmozzarella.\nSallader:\nCeasarsallad med kyckling. 149kr\nRomansallad, kyckling, cocktailtomater, krutonger, bacon och parmesan.\nCeasarsallad med räkor. 159kr\nRomansallad, räkor, cocktailtomater, krutonger och parmesan.\nHalloumisallad. 149kr\nFriterad halloumi med blandsallad, cocktailtomater, krutonger, picklad rödlök och kalamataoliver.\nServeras med srirachamajonnäs.\nPasta:\nPasta Carbonara 155kr\nKycklingpasta 155kr\nKycklingfilé med portabellosvamp i en krämig sås med röd pesto och grädde.\nOxfilépasta 165kr\nTärnad oxfilé med portabellosvamp och vårlök i en krämig tryffelsås.\nToppas med riven parmesan.\nLaxpasta 159kr\nLaxfilé med räkor och sparris i en len skaldjursvelouté.\nToppas med riven parmesan.\n(Alla pastarätter serveras med pasta casarecce och parmesanost. Har man allergi så har vi även ägg och glutenfri pasta",
+      "text": "LUNCH\nLunchen serveras på vardagar mellan kl: 11.15-13.30\nPå menyn hittar ni maträtter med inspiration från medelhavet.\nVi har alltid en fiskrätt och vegetariska alternativ. Utöver dagens rätter kan du välja goda pastarätter och fräscha sallader, poke bowls och matvåfflor.\nVeckans lunch\nsalladsbuffé ingår\nUngsbakad lax med paq choi, ris, salladslök och ponzusås 139 kr\nRaggmunksvåffla med bacon, rårörda lingon och grönkålschips 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa med ostsmörgås 109 kr\nZucchini och fetaostsallad 99 kr\nVeckans erbjudande 99 kr\nFajitakykling med ris, het mangosalsa, salladslök, nachos och jalapeños\nRaggmunksvåffla med bacon, grönkålschips och rårörda lingon 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa och ostsmörgås 109 kr\nVeckans erbjudande 99 kr\nSalladsbuffe samt egenrostad kaffe ingår\nVälkomna!",
+      "week": null,
+      "config": "https://www.melinscafe.se/lunch|LUNCH|bottom of page|"
+    },
+    "bon-bon": {
+      "ok": true,
+      "text": "Lunch v.48\nVardagar kl 11.30 - 14.00\nTill lunchen ingår bordsvatten, bröd, färskost och kaffe.\nDagens Rätt\n155\nMåndag\nKlassisk Wallenbergare på kalv med potatispuré, rårörda lingon, gröna ärtor och brynt smör\n155\nTisdag\nStekt fläsk från Bondens Skafferi med löksås, rårörda lingon och kokt potatis\n155\nOnsdag\nSchnitzelonsdag: Schnitzel Carbonara style – friterad svensk fläskschnitzel med rostat sidfläsk, parmesankräm, svartpepparsky och friterad potatis\n155\nTorsdag\nCoq au vin på svensk kyckling med potatispuré, sidfläsk, blandsvamp och lök\n155\nFredag\nGrillfredag: Grillad svensk flapsteak med potatisgratäng, pepparsås, bakad tomat och örtsallad\n155\nVeckans Val\n199\nVeckans Special\nOxfilépasta i tryffelsås med bakad svamp, friterad kål och riven parmesan\n199\n169\nVeckans Fisk\nHalstrad laxfilé med musselsås, örtstompad potatis, bakad purjolök och gröna ärtor\n169\n149\nVeckans Vegetariska\nPanerad rotsellerischnitzel med vitlökssmör, gröna ärtor, citron, kapris och friterad potatis\n149",
       "week": 48,
       "year": 2026,
-      "config": "https://www.cioccolata.nu/lunch/|DAGENS LUNCH|Klicka här|"
+      "config": "https://www.bonbonbrasserie.se/lunch-meny|Lunch v.|À La Carte|"
     },
     "ekkallan": {
       "ok": true,
@@ -55,13 +62,6 @@
       "week": 4,
       "year": 2026,
       "config": "https://ekkallanmatodryck.se/ekkallan-storgatan/|Dagens lunch|After work|"
-    },
-    "bouquet": {
-      "ok": true,
-      "text": "Veckans lunch\nServeras kl 11-15\nTill lunchen ingår bordsvatten, sallad och kaffe.\nPlat du jour v.48 149 kr\nÖrt- och Helstekt Kotlettrad\nStekt kotlettrad toppad med bacon, purjolök och äpple serveras med pressad potatis, svartvinbärsgelé samt gräddsås\nPanerad Flundrafilé\nPanerad och stekt flundrafilé serveras med dillkokt potatis, smörkokta ärtor och morötter samt remouladsås\nTomat- och Saffransrisotto\nRisotto smaksatt med tomat och saffran serveras med smulad fetaost, rostade kikärtor, friterad salvia samt green garlicdressing",
-      "week": 48,
-      "year": 2026,
-      "config": "https://brasseriebouquet.se/lunch|Veckans lunch|Tarte Flambée|"
     }
   }
 }
