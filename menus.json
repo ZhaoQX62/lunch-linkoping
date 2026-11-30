@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T09:30:11.915Z",
+  "updated": "2026-11-30T21:26:58.204Z",
   "menus": {
     "ekkallan": {
       "ok": true,
@@ -50,18 +50,18 @@
       "year": 2026,
       "config": "https://www.bonbonbrasserie.se/lunch-meny|Lunch v.|À La Carte|"
     },
-    "yogi": {
-      "ok": true,
-      "text": "Lunchmeny v. 48\nKan beställas vardagar mellan kl. 11:30-14:00.\nBeställ avhämtning nedan!\nBeställ lunch online\nDagens lunch för 145kr inkl. salladsbuffé, bröd, måltidsdryck, kaffe (avhämtning 120kr inkl. sallad och bröd)\n(veckans sallader 159kr / 143kr för avhämtning)\nSeniorrabatt från 65 år mellan 13:00-14:00: 120kr, avhämtning 105kr\nMåndag\nA. Gratinerad färsk lubbfilé\nhemgjord räksås, kokt potatis, persiljebakade morötter\nB. Paella\nmed kyckling, fläsk och chorizo\nC. Stark kyckling korma**\ntoppad med cashewnötter och russin\nTisdag\nA. Fiskgryta bouillabaisse\ntoppad med handskalade räkor och apelsinaioli\nB1. Raggmunk\nmed stekt fläsk och rårörda lingon\nB2. Stekt fläsk\nmed med bruna bönor och kokt potatis\nC. Tandoorigrillad hariyali kyckling**\nmed baltisås, sallad, ris\n(marinerad med färska gröna örter, yoghurt, vitlök, chili)\nOnsdag\nA. Sotad lax\nmed mangocrème, picklad rödlök och gurka, kokt potatis\nB. Fläsknoisette piccata\nmed mustig tomatsås, ugnsgrillad potatis\nC. Gosht Madras***\nkokosdoftande nötköttsgryta med curryblad\nTorsdag\nA. Pankopanerad rödspätta\nkrämig krabbfiskröra med blekselleri, kokt potatis\nB. Timjansfärsbiff\npotatisstomp med purjolök, gelé, picklad gurka\nC. Tandoorigrillad malai kyckling**\nmed currysås, sallad, ris\n(marinerad med cashewnötter, vitlök, ingefära)\nFredag\nA. Nori- och sesamstekt torskfile\nteriyakisås, jasminris, vitlöksdoftande pak choi\nB. Helstekt sojamarinerad fläskfilé\nmed råstekt potatis, skysås, tryffelaioli\nC. Lamm rogan josh**\nHela veckan\nVeckans pasta\nPasta med nötkött, pepparsås, toppad med riven grana padano\nDagens vegetariska**\nPalak paneer (spenatgryta med indisk färskost)\nVietnamesisk risnudelsallad\npå handskalade räkor, krispiga grönsaker, nuoc mam, inlagd rättika och morot, toppad med koriander och jordnötter",
-      "week": 48,
-      "year": 2026,
-      "config": "https://restaurangyogi.com/lunch|Lunchmeny v.|Öppettider|"
-    },
     "melins": {
       "ok": true,
       "text": "LUNCH\nLunchen serveras på vardagar mellan kl: 11.15-13.30\nPå menyn hittar ni maträtter med inspiration från medelhavet.\nVi har alltid en fiskrätt och vegetariska alternativ. Utöver dagens rätter kan du välja goda pastarätter och fräscha sallader, poke bowls och matvåfflor.\nVeckans lunch\nsalladsbuffé ingår\nUngsbakad lax med paq choi, ris, salladslök och ponzusås 139 kr\nRaggmunksvåffla med bacon, rårörda lingon och grönkålschips 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa med ostsmörgås 109 kr\nZucchini och fetaostsallad 99 kr\nVeckans erbjudande 99 kr\nFajitakykling med ris, het mangosalsa, salladslök, nachos och jalapeños\nRaggmunksvåffla med bacon, grönkålschips och rårörda lingon 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa och ostsmörgås 109 kr\nVeckans erbjudande 99 kr\nSalladsbuffe samt egenrostad kaffe ingår\nVälkomna!",
       "week": null,
       "config": "https://www.melinscafe.se/lunch|LUNCH|bottom of page|"
+    },
+    "yogi": {
+      "ok": true,
+      "text": "Lunchmeny v. 49\nKan beställas vardagar mellan kl. 11:30-14:00.\nBeställ avhämtning nedan!\nBeställ lunch online\nDagens lunch för 145kr inkl. salladsbuffé, bröd, måltidsdryck, kaffe (avhämtning 120kr inkl. sallad och bröd)\n(veckans sallader 159kr / 143kr för avhämtning)\nSeniorrabatt från 65 år mellan 13:00-14:00: 120kr, avhämtning 105kr\nMåndag\nA. Gratinerad färsk lubbfilé\nhemgjord räksås, kokt potatis, persiljebakade morötter\nB. Paella\nmed kyckling, fläsk och chorizo\nC. Stark kyckling korma**\ntoppad med cashewnötter och russin\nTisdag\nA. Fiskgryta bouillabaisse\ntoppad med handskalade räkor och apelsinaioli\nB1. Raggmunk\nmed stekt fläsk och rårörda lingon\nB2. Stekt fläsk\nmed med bruna bönor och kokt potatis\nC. Tandoorigrillad hariyali kyckling**\nmed baltisås, sallad, ris\n(marinerad med färska gröna örter, yoghurt, vitlök, chili)\nOnsdag\nA. Sotad lax\nmed mangocrème, picklad rödlök och gurka, kokt potatis\nB. Fläsknoisette piccata\nmed mustig tomatsås, ugnsgrillad potatis\nC. Gosht Madras***\nkokosdoftande nötköttsgryta med curryblad\nTorsdag\nA. Pankopanerad rödspätta\nkrämig krabbfiskröra med blekselleri, kokt potatis\nB. Timjansfärsbiff\npotatisstomp med purjolök, gelé, picklad gurka\nC. Tandoorigrillad malai kyckling**\nmed currysås, sallad, ris\n(marinerad med cashewnötter, vitlök, ingefära)\nFredag\nA. Nori- och sesamstekt torskfile\nteriyakisås, jasminris, vitlöksdoftande pak choi\nB. Helstekt sojamarinerad fläskfilé\nmed råstekt potatis, skysås, tryffelaioli\nC. Lamm rogan josh**\nHela veckan\nVeckans pasta\nPasta med nötkött, pepparsås, toppad med riven grana padano\nDagens vegetariska**\nPalak paneer (spenatgryta med indisk färskost)\nVietnamesisk risnudelsallad\npå handskalade räkor, krispiga grönsaker, nuoc mam, inlagd rättika och morot, toppad med koriander och jordnötter",
+      "week": 49,
+      "year": 2026,
+      "config": "https://restaurangyogi.com/lunch|Lunchmeny v.|Öppettider|"
     }
   }
 }
