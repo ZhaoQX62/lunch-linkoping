@@ -58,11 +58,22 @@ jobs:
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
-      # Checks that changed nothing skip the deploy; code pushes and forced runs always deploy.
-      - if: steps.commit.outputs.changed == 'true' || github.event_name == 'push' || inputs.force
+      # Compare with what the live site actually serves, not just with the repo: if an earlier
+      # deploy failed after its commit (e.g. a Pages timeout), this run deploys it again.
+      - name: Is the live site up to date?
+        id: live
+        run: |
+          owner=$(echo "${GITHUB_REPOSITORY%%/*}" | tr 'A-Z' 'a-z'); name=${GITHUB_REPOSITORY#*/}
+          live=$(curl -sf "https://$owner.github.io/$name/menus.json?t=$(date +%s)" \
+            | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{try{console.log(JSON.parse(d).updated||'')}catch{console.log('')}})" || true)
+          repo=$(node -p "require('./menus.json').updated || ''")
+          echo "live site: ${live:-unreachable}  repo: $repo"
+          if [ -n "$live" ] && [ "$live" = "$repo" ]; then echo "stale=false" >> "$GITHUB_OUTPUT"; else echo "stale=true" >> "$GITHUB_OUTPUT"; fi
+      # Deploy when the live site is behind the repo; code pushes and forced runs always deploy.
+      - if: steps.live.outputs.stale == 'true' || github.event_name == 'push' || inputs.force
         uses: actions/upload-pages-artifact@v3
         with:
           path: .
       - id: deploy
-        if: steps.commit.outputs.changed == 'true' || github.event_name == 'push' || inputs.force
+        if: steps.live.outputs.stale == 'true' || github.event_name == 'push' || inputs.force
         uses: actions/deploy-pages@v4
