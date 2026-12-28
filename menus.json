@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-28T06:21:53.163Z",
+  "updated": "2026-12-28T09:30:20.018Z",
   "menus": {
+    "ekkallan": {
+      "ok": true,
+      "text": "Dagens lunch\nStorgatan\nPris 139 kr\n(Avhämtning 125kr)\nMåndag – Fredag 11:00 – 14:30\nInkl. sallad, bröd, kaffe.\nVecka 53\nMåndag\nFLÄSKFILÉ MED STEKT POTATIS, BACON-& SVAMPSÅS OCH ROTFRUKTR\nCITRONPOCHERAD FISKFILÉ MED VITVINSSÅS, GRÖNSAKER, POTATIS\nTisdag\nRAGGMUNK MED STEKT FLÄSK OCH LINGON\nLAX MED ROMSÅS, CITRONETTE OCH KLYFTPOTATIS\nOnsdag\nKYCKLINGSCHNITZEL MED UGNSBAKAD POTATIS, PERSILJESMÖR, ÄRTOR, SKYSÅS\nPANERAD SPÄTTA MED REMOULADSÅS, POTATIS, ÄRTOR\nTorsdag\nNYÅRSAFTON STÄNGT\nGOTT NYTT ÅR\nFredag\nNYÅRSDAGEN STÄNGT",
+      "week": 53,
+      "year": 2026,
+      "config": "https://ekkallanmatodryck.se/ekkallan-storgatan/|Dagens lunch|After work|"
+    },
     "grand": {
       "ok": true,
       "text": "Lunch V. 53\nMellandagslunch\nVardagar kl 11:00 - 14:00\nSalladsbuffé, bröd samt kaffe & kaka ingår. 10% avdrag på avhämtning för alla rätter. Varje vardag efter kl 13.00 erbjuder vi seniorrabatt (till alla över 60 år) på dagens lunch.\n159\nMåndag–onsdag\nHelstekt flankstek med rosmarinsky, fetaostkräm och potatissallad med soltorkad tomat, oliver och kapris. (M)\n159\nTorsdag\nNyårsafton\nFredag\nStängt\n159\nVeckans Vegetariska\nGrönsaksratatouille med friterad halloumi, örtkräm och potatis. (M)\n159\n179\nVeckans fisk\nFiskgryta med smak av tomat och vitt vin, toppas med räkor och aioli. (F, SK, Ä)\n179\nVeckans pasta\nPasta pomodoro med mozzarella och parmesan. (Ä, G, M)\n179\nGrands klassiker\nKöttbullar, gräddsås, pressgurka, rårörda lingon & potatispuré (Ä, G, M)\n179\nGrands Caesarsallad\nVälj mellan Svensk kyckling & bacon eller räkor(tillägg 10kr) Romansallad caesardressing, krutonger & parmesan (Ä, M, G)\n179",
@@ -15,13 +22,6 @@
       "year": 2026,
       "config": "https://restaurangyogi.com/lunch|Lunchmeny v.|Öppettider|"
     },
-    "melins": {
-      "ok": true,
-      "text": "LUNCH\nLunchen serveras på vardagar mellan kl: 11.15-13.30\nPå menyn hittar ni maträtter med inspiration från medelhavet.\nVi har alltid en fiskrätt och vegetariska alternativ. Utöver dagens rätter kan du välja goda pastarätter och fräscha sallader, poke bowls och matvåfflor.\nVeckans lunch\nsalladsbuffé ingår\nUngsbakad lax med paq choi, ris, salladslök och ponzusås 139 kr\nRaggmunksvåffla med bacon, rårörda lingon och grönkålschips 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa med ostsmörgås 109 kr\nZucchini och fetaostsallad 99 kr\nVeckans erbjudande 99 kr\nFajitakykling med ris, het mangosalsa, salladslök, nachos och jalapeños\nRaggmunksvåffla med bacon, grönkålschips och rårörda lingon 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa och ostsmörgås 109 kr\nVeckans erbjudande 99 kr\nSalladsbuffe samt egenrostad kaffe ingår\nVälkomna!",
-      "week": null,
-      "config": "https://www.melinscafe.se/lunch|LUNCH|bottom of page|",
-      "lastError": "fetch failed"
-    },
     "cioccolata": {
       "ok": true,
       "text": "DAGENS LUNCH\nMåndag:\nFläskschnitzel serveras med rostad potatis samt rödvinssås och bearnaisesås. Toppas med ärtor.\nPanerad rödspättafilé serveras med kokt potatis och dansk remouladsås. Toppas med citron.\nTisdag:\nFläskschnitzel serveras med rostad potatis samt rödvinssås och bearnaisesås. Toppas med ärtor.\nPanerad rödspättafilé serveras med kokt potatis och dansk remouladsås. Toppas med citron.\nOnsdag:\nFläskschnitzel serveras med rostad potatis samt rödvinssås och bearnaisesås. Toppas med ärtor.\nPanerad rödspättafilé serveras med kokt potatis och dansk remouladsås. Toppas med citron.\nVeganska/ Vegetariska:\nFalafel 149kr\nServeras med rostad potatis, blandsallad och srirachadressing.\nVegetarisk pasta 159 kr\nKrämig pasta med portabellosvamp, vårlök, röd pesto och grädde.Toppas med buffelmozzarella.\nSallader:\nCeasarsallad med kyckling. 155kr\nRomansallad, kyckling, cocktailtomater, krutonger, bacon och parmesan.\nCeasarsallad med räkor. 165kr\nRomansallad, räkor, cocktailtomater, krutonger och parmesan.\nHalloumisallad. 155kr\nFriterad halloumi med blandsallad, cocktailtomater, krutonger, picklad rödlök och kalamataoliver.\nServeras med srirachamajonnäs.\nPasta:\nPasta Carbonara 159kr\nKycklingpasta 159kr\nKycklingfilé med portabellosvamp i en krämig sås med röd pesto och grädde.\nOxfilépasta 169kr\nTärnad oxfilé med portabellosvamp och vårlök i en krämig tryffelsås.\nToppas med riven parmesan.\nLaxpasta 165kr\nLaxfilé med räkor och sparris i en len skaldjursvelouté.\nToppas med riven parmesan.\n(Alla pastarätter serveras med pasta casarecce och parmesanost. Har man allergi så har vi även ägg och glutenfri pasta",
@@ -29,26 +29,19 @@
       "year": 2026,
       "config": "https://www.cioccolata.nu/lunch/|DAGENS LUNCH|Klicka här|"
     },
-    "von-dufva": {
+    "melins": {
       "ok": true,
-      "text": "Dagens höjdpunkt 142:-\nVecka 52\nMÅNDAG\nSenapspanerad fläsknoisette serveras med rostad potatis,\nvitlöksfrästa haricotsverts, persiljesmör (L) samt skysås.\nVegetariskt\nTortellini (G,L) i krämig parmesansås toppas med bakad tomat, rostade solrosfrön, parmesanflakes och örtolja.\nTISDAG\nPocherad laxfilé serveras med pomme duchesse,\nvitvinssås, sparris, dill och citron.\nVegetariskt\nTortellini (L,G) i krämig parmesansås toppas med bakad tomat,\nrostade solrosfrön, parmesanflakes och örtolja.\nONSDAG 23/12\nSTÄNGT - JULLEDIGT\nTORSDAG - JULAFTON\nSTÄNGT – JULLEDIGT\nFREDAG - JULDDAGEN\nSTÄNGT – JULLEDIGT\nVälkomna åter måndagen den 11/1–2027\nVi önskar er en God Jul och ett Gott Nytt År!\nI lunchen ingår salladsbuffé, bröd, stilla vatten samt kaffe och kaka\nVarmt Välkomna!",
-      "week": 52,
-      "year": 2026,
-      "config": "https://stadsmissionenost.se/restaurang-von-dufva/lunch|Dagens höjdpunkt|Kontakta oss|"
+      "text": "LUNCH\nLunchen serveras på vardagar mellan kl: 11.15-13.30\nPå menyn hittar ni maträtter med inspiration från medelhavet.\nVi har alltid en fiskrätt och vegetariska alternativ. Utöver dagens rätter kan du välja goda pastarätter och fräscha sallader, poke bowls och matvåfflor.\nVeckans lunch\nsalladsbuffé ingår\nUngsbakad lax med paq choi, ris, salladslök och ponzusås 139 kr\nRaggmunksvåffla med bacon, rårörda lingon och grönkålschips 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa med ostsmörgås 109 kr\nZucchini och fetaostsallad 99 kr\nVeckans erbjudande 99 kr\nFajitakykling med ris, het mangosalsa, salladslök, nachos och jalapeños\nRaggmunksvåffla med bacon, grönkålschips och rårörda lingon 139 kr\nPasta Alfredo 145 kr\nBlomkålssoppa och ostsmörgås 109 kr\nVeckans erbjudande 99 kr\nSalladsbuffe samt egenrostad kaffe ingår\nVälkomna!",
+      "week": null,
+      "config": "https://www.melinscafe.se/lunch|LUNCH|bottom of page|",
+      "lastError": "fetch failed"
     },
     "bon-bon": {
       "ok": true,
-      "text": "Lunch v.52\nVardagar kl 11.30 - 14.00\nTill lunchen ingår bordsvatten, bröd, färskost och kaffe.\nDagens Rätt\n155\nMåndag\nPannbiff med gräddsås, karamelliserad lök, kokt potatis, rårörda lingon och dillpicklad gurka\n155\nTisdag\nFriterad svensk kyckling med kålsallad, het sås och friterad potatis\n155\nOnsdag\nSchnitzelonsdag: Schnitzel cordon bleu på svenskt fläsk, fylld med ost och skinka, serverad med gröna ärtor, bearnaisesås, rostad potatis och citron\n155\nTorsdag\nSTÄNGT\nFredag\nLunchstängt. Vi öppnar för",
-      "week": 52,
+      "text": "Lunch v.53\nVardagar kl 11.30 - 14.00\nTill lunchen ingår bordsvatten, bröd, färskost och kaffe.\nVeckans Val\n155\nKött\nKalvköttbullar med kokt potatis, gräddsås, dillpicklad gurka, rårörda lingon och persilja.\n155\n169\nFisk\nStekt strömming med potatispuré, rårörda lingon, gröna ärtor, brynt smör och dill.\n169\n149\nVeg\nBakad spetskål med potatispuré, brynt smör, rostade valnötter, friterad svartkål och gröna ärtor.\n149",
+      "week": 53,
       "year": 2026,
       "config": "https://www.bonbonbrasserie.se/lunch-meny|Lunch v.|À La Carte|"
-    },
-    "ok-smak-tak": {
-      "ok": true,
-      "text": "Jul- och nyårsstängt - Lunchen öppnar igen 11/1 och à la carte 14/1 - Se öppettider\nPRESENTKORT\nEtt kort. Massor av möjligheter.\nGe bort en upplevelse istället för ännu en sak under granen. Med vårt presentkort får mottagaren själv välja mellan god mat, härliga smaker och minnesvärda stunder hos oss på ÖK Smak & Tak.\nDen perfekta julklappen till familj, vänner, kollegor eller någon du tycker förtjänar något extra.\nKöp ditt presentkort idag och ge bort något att längta till.\nKöp ditt presentkort länken nedan!\nÖK Smak & Tak\nKöp presentkort\nReservation\nSkip to content\nMeny\nGoda smaker av goda råvaror\nBoka bord\nlunch\nMiddag\nAfterwork\nafternoon tea\nSe öppettider\nlunch\nDagens rätt 155:- / Dagens vegetariska 150:- före kl 13, sedan 130:-\nInklusive sallad, bröd, smör och kaffe/kaka.\nAvhämtning 125:-\nalltid på lunchen\nKlassisk\nÖKs klassiska köttbullar\nGräddsås, rårörda lingon och pressgurka. Serveras med potatispuré. (Ä, L)\n170/155:–\nVeckans sallad\nKyckling Bowl\nMarinerade nudlar, svensk kyckling, sojamajonnäs, mango, sjögrässallad. (Sesam, Baljväxt, Ä)\n170/155:–\nveckans lunch\nV.52\nMåndag\nPorchetta på östgöta gris\nPumpapuré, rostad potatis, rödvinssås.\nVeg\nSojabakad aubergine\nGlasnudlar, thaislaw, jordnötter. (Baljväxt)\nTisdag\nPanerad sej\nDanska remoulad, kokt potatis, ärtor och citron. (G, Ä)\nVeg\nFriterad ost\nBellaverde, rostad potatis, friterade kikärtor, jalapeno. (L, Ä)\nOnsdag\nJULSTÄNGT\nVeg\nJULSTÄNGT\nTorsdag\nJULSTÄNGT\nVeg\nJULSTÄNGT\nFredag\nJULSTÄNGT\nVeg\nJULSTÄNGT",
-      "week": 52,
-      "year": 2026,
-      "config": "https://oksmakochtak.se/lunchmeny/|Måndag – fredag||Ladda ner meny"
     },
     "bouquet": {
       "ok": true,
@@ -58,12 +51,19 @@
       "config": "https://brasseriebouquet.se/lunch|Veckans lunch|Tarte Flambée|",
       "lastError": "HTTP 500"
     },
-    "ekkallan": {
+    "von-dufva": {
       "ok": true,
-      "text": "Dagens lunch\nStorgatan\nPris 139 kr\n(Avhämtning 125kr)\nMåndag – Fredag 11:00 – 14:30\nInkl. sallad, bröd, kaffe.\nVecka 53\nMåndag\nFLÄSKFILÉ MED STEKT POTATIS, BACON-& SVAMPSÅS OCH ROTFRUKTR\nCITRONPOCHERAD FISKFILÉ MED VITVINSSÅS, GRÖNSAKER, POTATIS\nTisdag\nRAGGMUNK MED STEKT FLÄSK OCH LINGON\nLAX MED ROMSÅS, CITRONETTE OCH KLYFTPOTATIS\nOnsdag\nKYCKLINGSCHNITZEL MED UGNSBAKAD POTATIS, PERSILJESMÖR, ÄRTOR, SKYSÅS\nPANERAD SPÄTTA MED REMOULADSÅS, POTATIS, ÄRTOR\nTorsdag\nNYÅRSAFTON STÄNGT\nGOTT NYTT ÅR\nFredag\nNYÅRSDAGEN STÄNGT",
-      "week": 53,
+      "text": "Dagens höjdpunkt 142:-\nVecka 52\nMÅNDAG\nSenapspanerad fläsknoisette serveras med rostad potatis,\nvitlöksfrästa haricotsverts, persiljesmör (L) samt skysås.\nVegetariskt\nTortellini (G,L) i krämig parmesansås toppas med bakad tomat, rostade solrosfrön, parmesanflakes och örtolja.\nTISDAG\nPocherad laxfilé serveras med pomme duchesse,\nvitvinssås, sparris, dill och citron.\nVegetariskt\nTortellini (L,G) i krämig parmesansås toppas med bakad tomat,\nrostade solrosfrön, parmesanflakes och örtolja.\nONSDAG 23/12\nSTÄNGT - JULLEDIGT\nTORSDAG - JULAFTON\nSTÄNGT – JULLEDIGT\nFREDAG - JULDDAGEN\nSTÄNGT – JULLEDIGT\nVälkomna åter måndagen den 11/1–2027\nVi önskar er en God Jul och ett Gott Nytt År!\nI lunchen ingår salladsbuffé, bröd, stilla vatten samt kaffe och kaka\nVarmt Välkomna!",
+      "week": 52,
       "year": 2026,
-      "config": "https://ekkallanmatodryck.se/ekkallan-storgatan/|Dagens lunch|After work|"
+      "config": "https://stadsmissionenost.se/restaurang-von-dufva/lunch|Dagens höjdpunkt|Kontakta oss|"
+    },
+    "ok-smak-tak": {
+      "ok": true,
+      "text": "Jul- och nyårsstängt - Lunchen öppnar igen 11/1 och à la carte 14/1 - Se öppettider\nPRESENTKORT\nEtt kort. Massor av möjligheter.\nGe bort en upplevelse istället för ännu en sak under granen. Med vårt presentkort får mottagaren själv välja mellan god mat, härliga smaker och minnesvärda stunder hos oss på ÖK Smak & Tak.\nDen perfekta julklappen till familj, vänner, kollegor eller någon du tycker förtjänar något extra.\nKöp ditt presentkort idag och ge bort något att längta till.\nKöp ditt presentkort länken nedan!\nÖK Smak & Tak\nKöp presentkort\nReservation\nSkip to content\nMeny\nGoda smaker av goda råvaror\nBoka bord\nlunch\nMiddag\nAfterwork\nafternoon tea\nSe öppettider\nlunch\nDagens rätt 155:- / Dagens vegetariska 150:- före kl 13, sedan 130:-\nInklusive sallad, bröd, smör och kaffe/kaka.\nAvhämtning 125:-\nalltid på lunchen\nKlassisk\nÖKs klassiska köttbullar\nGräddsås, rårörda lingon och pressgurka. Serveras med potatispuré. (Ä, L)\n170/155:–\nVeckans sallad\nKyckling Bowl\nMarinerade nudlar, svensk kyckling, sojamajonnäs, mango, sjögrässallad. (Sesam, Baljväxt, Ä)\n170/155:–\nveckans lunch\nV.52\nMåndag\nPorchetta på östgöta gris\nPumpapuré, rostad potatis, rödvinssås.\nVeg\nSojabakad aubergine\nGlasnudlar, thaislaw, jordnötter. (Baljväxt)\nTisdag\nPanerad sej\nDanska remoulad, kokt potatis, ärtor och citron. (G, Ä)\nVeg\nFriterad ost\nBellaverde, rostad potatis, friterade kikärtor, jalapeno. (L, Ä)\nOnsdag\nJULSTÄNGT\nVeg\nJULSTÄNGT\nTorsdag\nJULSTÄNGT\nVeg\nJULSTÄNGT\nFredag\nJULSTÄNGT\nVeg\nJULSTÄNGT",
+      "week": 52,
+      "year": 2026,
+      "config": "https://oksmakochtak.se/lunchmeny/|Måndag – fredag||Ladda ner meny"
     }
   }
 }
